@@ -1,0 +1,209 @@
+body{
+   background-color: #D2E7D0;
+}
+/*nav bar*/
+.nav{
+    display:flex;
+    flex-direction: row;
+    width:100%;
+    height:50px;
+    background-color:white;
+    margin:10px;
+    gap:120px;
+    padding-top:50px;
+    }
+ .two a{
+    text-decoration: none;
+    margin-left:30px;
+    font-size:20px;
+    padding-top:20px;
+ } 
+ .three{
+    background-color: rgb(139, 214, 139);
+    width:150px;
+    height:40px;
+    color:white;
+    display:flex;
+    flex-direction: row;
+    gap:60px;
+    border-radius: 10px;
+    padding:5px;
+ }  
+ .four img {
+    margin-left:30px;
+ }
+@media(max-width:767px){
+    .nav{
+        gap:20px;
+    }
+     .two a{
+    font-size:15px;
+    margin-left:10px;
+ } 
+}
+@media((min-width:768px) and (max-width:1024px))
+{
+.nav{
+        gap:40px;
+    }
+     .two a{
+    font-size:15px;
+    margin-left:10px;
+ }     
+}
+
+.img img{
+    width:100%;
+    height:100%;
+}
+/*cold pressed soap*/
+.head{
+   text-align: center;
+   font-size: 2rem;
+}
+.para{
+   text-align: center;
+   font-size:20px;
+}
+.threebar{
+   display:flex;
+   flex-direction: row;
+   gap:50px;
+   margin-left:100px;
+}
+.threebar img{
+   border-radius:20px;
+   margin:30px;
+}
+@media(max-width:767px){
+  .threebar{
+   display:flex;
+   flex-direction:column;
+   gap:10px;
+   margin-left:100px;
+} 
+}
+@media((min-width:767px) and (max-width:1024px)){
+   .threebar{
+   display:flex;
+   flex-direction:row;
+   gap:5px;
+   margin-left:10px;
+}
+.threebar img{
+   border-radius:20px;
+   margin:10px;
+}
+}
+/*mext page with three column*/
+.threecol{
+   margin:30px;
+   display:flex;
+   flex-direction: row;
+   gap:50px;
+   font-size:15px;
+   margin-left:100px;
+}
+.secondcol{
+   display:flex;
+   flex-direction:row;
+   gap:30px;
+}
+.down{
+   margin-top:50px;
+}
+.up{
+   margin-top:-80px;
+}
+@media(max-width:767px){
+   .threecol{
+      display:flex;
+      flex-direction:column;
+      gap:50px;
+   }
+}
+/*natural made with love*/
+.nature{
+    display:flex;
+    flex-direction: row;
+    gap:150px;
+    margin-left:100px;
+}
+.nature p{
+    font-size:20px;
+}
+.nature img{
+    margin-top:50px;
+}
+.rightnature{
+    margin-top:50px;
+}
+/*team*/
+.shadow img{
+   box-shadow:3px 4px 5px grey;
+   border-radius:20px;
+}
+.product{
+   display:grid;
+   grid-template-columns:repeat(3,1fr);
+   margin-left:50px;
+}
+.pro h1{
+margin-left:80px;
+}
+.skin{
+   display:flex;
+   flex-direction: row;
+   margin-left:50px;
+   gap:20px;
+}
+/*last page*/
+.last{
+   display:flex;
+   flex-direction:row;
+   gap:100px;
+   margin-left:100px;
+   font-size:1.3rem;
+margin-top:100px;
+}
+@media(max-width:767px){
+  .last{
+   display:flex;
+   flex-direction:column;
+   gap:50px;
+   margin-left:100px;
+   font-size:1.3rem;
+margin-top:100px;
+} 
+}
+@media((min-width:767px) and (max-width:1024px)){
+   .last{
+   display:flex;
+   flex-direction:row;
+   gap:50px;
+   margin-left:50px;
+   font-size:1.3rem;
+margin-top:100px;
+}
+}
+.foot{
+display:flex;
+flex-direction: row;
+gap:200px;
+margin-left:100px;
+margin-top:100px;
+}
+@media(max-width:767px){
+   .foot{
+      display:flex;
+      flex-direction: column;
+   }
+}
+@media((min-width:767px) and (max-width:1024px)){
+   .foot{
+      display:flex;
+      flex-direction: row;
+      gap:50px;
+      margin-left:50px;
+   }
+}
